@@ -8,7 +8,7 @@ The main goal of this library is to create a more flexible set of Vector types, 
       &ensp;<code><a href="#"><u>VectorTyping</u></a></code>
     </summary>
     <ul><blockquote>
-      <hr><p> </p>
+      <p> </p>
       ⦁&emsp;<code><a href="#"><u>Vector4Int</u></a></code>
       <p> </p>
       <details>
