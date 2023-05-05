@@ -1,3 +1,5 @@
+[[This article is a work in progress.]]
+
 <blockquote>
   <samp>struct</samp> in <kbd><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping">VectorTyping</a></kbd></blockquote>
 <p> </p>
