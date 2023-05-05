@@ -1,6 +1,8 @@
-## Welcome to the VectorTyping Scripting Wiki!
+## Welcome to the VTS Wiki!
 
-The main goal of this library is to create a more flexible set of Vector types, allowing for further functionality than those in the `UnityEngine` namespace.
+<blockquote><kbd>&nbsp;<br/>&nbsp; <i>Also known as the VectorTyping Scripting Wiki.</i> &nbsp;&nbsp;<br/>&nbsp;</kbd></blockquote>
+
+<br/>The main goal of this library is to create a more flexible set of Vector types, allowing for further functionality than those in the `UnityEngine` namespace.
 
 This scripting wiki will contain all the classes and namespaces in the VectorTyping library that are available to be used in scripts along with their methods, properties and any other information relevant to their use.
 <hr>
