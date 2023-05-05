@@ -1,6 +1,6 @@
 ## Welcome to the VTS Wiki!
 
-<blockquote><kbd>&nbsp;<br/>&nbsp; <i>Also known as the VectorTyping Scripting Wiki.</i> &nbsp;&nbsp;<br/>&nbsp;</kbd></blockquote>
+<blockquote><kbd>&nbsp;<br/>&nbsp;<i><code>Also known as the VectorTyping&nbsp;Scripting&nbsp;Wiki.</code></i> &nbsp;&nbsp;<br/>&nbsp;</kbd></blockquote>
 
 <br/>The main goal of this library is to create a more flexible set of Vector types, allowing for further functionality than those in the `UnityEngine` namespace.
 
