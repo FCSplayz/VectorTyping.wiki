@@ -9,7 +9,7 @@ This scripting wiki will contain all the classes and namespaces in the VectorTyp
 <dl>
   <details>
     <summary style="cursor: pointer;  pointer-events: none;">
-      &ensp;<code><a href="#"><u>VectorTyping</u></a></code>
+      &ensp;<code><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a></code>
     </summary>
     <ul><blockquote>
       <p> </p>
