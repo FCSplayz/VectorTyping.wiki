@@ -8,7 +8,7 @@ This scripting wiki will contain all the classes and namespaces in the VectorTyp
 ## Wiki Navigation
 Below you can find the navigation to the pages of this wiki. Additionally, you can also use the sidebar to navigate the wiki without having to return to the home page.
 <p> </p>
-&nbsp;⦁&emsp;<code><a href="https://github.com/FCSplayz/VectorTyping/wiki"><u>Home</u></a></code></dd>
+&nbsp;⦁&ensp;&nbsp;<code><a href="https://github.com/FCSplayz/VectorTyping/wiki"><u>Home</u></a></code></dd>
 </dl>
 <hr><br/>
 
