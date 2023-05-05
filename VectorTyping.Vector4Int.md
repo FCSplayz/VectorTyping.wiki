@@ -67,3 +67,30 @@ This structure can be used to do 4D vector calculations and manipulations that d
     </tr>
   </tbody>
 </table>
+
+
+## Properties
+<table>
+  <tbody>
+    <tr>
+      <td><a href="#"><u><samp>x</samp></u></a></td>
+      <td>X component of the vector.</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>y</samp></u></a></td>
+      <td>Y component of the vector.</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>z</samp></u></a></td>
+      <td>Z component of the vector.</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>w</samp></u></a></td>
+      <td>W component of the vector.</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>this[int]</samp></u></a></td>
+      <td>Access the x, y, z or w components using [0], [1], [2] or [3] respectively.</td>
+    </tr>
+  </tbody>
+</table>
