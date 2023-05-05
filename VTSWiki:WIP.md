@@ -14,7 +14,7 @@ When a page has the following message box below:
 
 It means that the page is currently incomplete and is missing information, but is in the process of being worked on.<br/><br/>
 
-## Usage of WIP pages
+## Usage of WIP pages for info
 <p>While it is not discouraged to be using these pages for the information that they do have, one must still take into consideration that the page is incomplete and therefore may not prove to be as helpful as a completed page would.</p>
 
 ##
