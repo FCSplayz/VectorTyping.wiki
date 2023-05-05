@@ -4,7 +4,7 @@ When a page has the following message box below:
     <tr>
       <td align="center">
         <hr>
-        <code><kbd>🚧</kbd></code>&ensp;<b><i>[[- This article is a work in progress. -|VTSWiki:WIP]]</b></i>&ensp;<code><kbd>🚧</kbd></code>
+        <code><kbd>🚧</kbd></code>&ensp;<b><i><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:WIP">- <u>This article is a work in progress.</u> -</a></b></i>&ensp;<code><kbd>🚧</kbd></code>
         <hr>
         <p> </p>
       </td>
