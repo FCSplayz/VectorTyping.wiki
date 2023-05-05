@@ -10,7 +10,7 @@
     </summary>
     <ul><blockquote>
       <p> </p>
-      ⦁&emsp;<code><a href="#"><u>Vector4Int</u></a></code>
+      ⦁&emsp;<code><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a></code>
     </blockquote></ul>
   </details>
 </dl>
