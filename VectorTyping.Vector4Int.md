@@ -3,7 +3,7 @@
     <tr>
       <td align="center">
         <hr>
-        <code><kbd>🚧</kbd></code>&ensp;<b><i>[[- This article is a work in progress. -]]</b></i>&ensp;<code><kbd>🚧</kbd></code>
+        <code><kbd>🚧</kbd></code>&ensp;<b><i>[[- This article is a work in progress. -|VTSWiki:WIP]]</b></i>&ensp;<code><kbd>🚧</kbd></code>
         <hr>
         <p> </p>
       </td>
