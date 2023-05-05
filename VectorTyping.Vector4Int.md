@@ -1,4 +1,7 @@
-[[This article is a work in progress.]]
+<hr>
+  🚧&ensp;<b><i>[[- This article is a work in progress. -]]</b></i>&ensp;🚧
+<hr>
+<br/>
 
 <blockquote>
   <samp>struct</samp> in <kbd><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping">VectorTyping</a></kbd></blockquote>
