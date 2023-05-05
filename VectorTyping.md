@@ -1,5 +1,5 @@
 **VectorTyping** is the namespace which this library can be called from.
-It can be added to your project using the following using directive:
+It can be added to your project using the following <samp>using</samp> directive:
 <blockquote>
   <code><kbd> 1</kbd> using VectorTyping;  </code>
 </blockquote>
