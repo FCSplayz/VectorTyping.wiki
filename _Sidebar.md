@@ -23,5 +23,3 @@
     </blockquote></ul>
   </details>
 </dl>
-
-<hr>
