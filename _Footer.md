@@ -1,1 +1,2 @@
-<a href="#">Return to top</a>
+<hr>
+<a href="#">Return to top of page</a>
