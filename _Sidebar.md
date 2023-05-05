@@ -1,6 +1,6 @@
 ## Wiki Navigation
 <code><a href="https://github.com/FCSplayz/VectorTyping/wiki"><u>Home</u></a></code>
-<hr>
+<hr><br/>
 
 <dl>
   <details>
