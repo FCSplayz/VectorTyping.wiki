@@ -3,7 +3,7 @@
     <tr>
       <td align="center">
         <hr>
-        <code><kbd>🚧</kbd></code>&ensp;<b><i><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:WIP">- <u>This article is a work in progress.</u> -</a></b></i>&ensp;<code><kbd>🚧</kbd></code>
+        &nbsp;<code><kbd>🚧</kbd></code>&ensp;<b><i><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:WIP">-&thinsp;<u>This article is a work in&nbsp;progress.</u>&thinsp;-</a></b></i>&nbsp;
         <hr>
         <p> </p>
       </td>
