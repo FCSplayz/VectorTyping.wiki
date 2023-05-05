@@ -1,0 +1,55 @@
+<blockquote>
+  <samp>struct</samp> in <kbd><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping">VectorTyping</a></kbd></blockquote>
+<p> </p>
+
+## Description
+<i>Representation of 4D vectors and points using integers.</i><br/>
+
+This structure can be used to do 4D vector calculations and manipulations that don't require a floating-point result.
+
+
+## Static Properties
+<table>
+  <tbody>
+    <tr>
+      <td><a href="#"><u><samp>zero</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, 0, 0, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>one</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(1, 1, 1, 1).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>up</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, 1, 0, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>down</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, -1, 0, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>left</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(-1, 0, 0, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>right</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(1, 0, 0, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>forward</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, 0, 1, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>back</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, 0, -1, 0).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>outward</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, 0, 0, -1).</td>
+    </tr>
+    <tr>
+      <td><a href="#"><u><samp>inward</samp></u></a></td>
+      <td>Shorthand for writing Vector4Int(0, 0, 0, 1).</td>
+    </tr>
+  </tbody>
+</table>
