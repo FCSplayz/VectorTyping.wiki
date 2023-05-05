@@ -1,5 +1,5 @@
 ## Wiki Navigation
-&nbsp;⦁&emsp;<code><a href="https://github.com/FCSplayz/VectorTyping/wiki"><u>Home</u></a></code></dd>
+&nbsp;⦁&ensp;&nbsp;<code><a href="https://github.com/FCSplayz/VectorTyping/wiki"><u>Home</u></a></code></dd>
 </dl>
 <hr><br/>
 
