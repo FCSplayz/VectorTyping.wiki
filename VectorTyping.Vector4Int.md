@@ -27,43 +27,43 @@ This structure can be used to do 4D vector calculations and manipulations that d
   <tbody>
     <tr>
       <td><a href="#"><u><samp>zero</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, 0, 0, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>one</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(1, 1, 1, 1).</td>
+      <td>Shorthand for writing <samp>Vector4Int(1,&nbsp;1,&nbsp;1,&nbsp;1)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>up</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, 1, 0, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;1,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>down</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, -1, 0, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;-1,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>left</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(-1, 0, 0, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(-1,&nbsp;0,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>right</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(1, 0, 0, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(1,&nbsp;0,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>forward</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, 0, 1, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;1,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>back</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, 0, -1, 0).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;-1,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>outward</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, 0, 0, -1).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;0,&nbsp;-1)</samp>.</td>
     </tr>
     <tr>
       <td><a href="#"><u><samp>inward</samp></u></a></td>
-      <td>Shorthand for writing Vector4Int(0, 0, 0, 1).</td>
+      <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;0,&nbsp;1)</samp>.</td>
     </tr>
   </tbody>
 </table>
@@ -90,7 +90,7 @@ This structure can be used to do 4D vector calculations and manipulations that d
     </tr>
     <tr>
       <td><a href="#"><u><samp>this[int]</samp></u></a></td>
-      <td>Access the x, y, z or w components using [0], [1], [2] or [3] respectively.</td>
+      <td>Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> components using [0], [1], [2] or [3] respectively.</td>
     </tr>
   </tbody>
 </table>
