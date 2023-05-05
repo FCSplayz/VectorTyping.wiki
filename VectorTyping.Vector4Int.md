@@ -1,6 +1,15 @@
-<hr>
-  🚧&ensp;<b><i>[[- This article is a work in progress. -]]</b></i>&ensp;🚧
-<hr>
+<table>
+  <tbody>
+    <tr>
+      <td align="center">
+        <hr>
+        <code><kbd>🚧</kbd></code>&ensp;<b><i>[[- This article is a work in progress. -]]</b></i>&ensp;<code><kbd>🚧</kbd></code>
+        <hr>
+        <p> </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 <br/>
 
 <blockquote>
