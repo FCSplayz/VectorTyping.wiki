@@ -1,9 +1,9 @@
-Welcome to the VectorTyping Scripting Wiki!
+## Welcome to the VectorTyping Scripting Wiki!
 
 The main goal of this library is to create a more flexible set of Vector types, allowing for further functionality than those in the `UnityEngine` namespace.
 <hr>
 
-<h2>Wiki Navigation</h2>
+## Wiki Navigation
 <dl>
   <details>
     <summary style="cursor: pointer;  pointer-events: none;">
