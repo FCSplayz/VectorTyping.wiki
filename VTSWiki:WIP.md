@@ -1,8 +1,12 @@
 <table>
   <tbody>
     <tr>
-      <td>
-        <blockquote><s><i>!<b>[</b></i></s><code><kbd>&nbsp;<i>This page documents an element of the VTS Wiki itself.</i>&nbsp;</kbd></code><s><i><b>]</b>i</i></s></blockquote>
+      <td align="center">
+        <blockquote>
+          <s><i>!<b>[</b></i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&ensp;;</s><br/>
+          <code><kbd>&nbsp;<i>This&nbsp;page documents&nbsp;an&nbsp;element of&nbsp;the&nbsp;VTS&nbsp;Wiki&nbsp;itself.</i>&nbsp;</kbd></code><br/>
+          <s>⸵&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<i><b>]</b>i</i></s>
+        </blockquote>
       </td>
     </tr>
   </tbody>
