@@ -2,7 +2,7 @@
   <tbody>
     <tr>
       <td>
-        <blockquote><s><i>|<b>[</b></i></s><code><kbd> <i>This page documents an element of the VTS Wiki itself.</i></kbd></code><s><i><b>]</b>|</i></s></blockquote>
+        <blockquote><s><i>|<b>[</b></i></s><code><kbd> <i>This page documents an element of the VTS Wiki itself.</i> </kbd></code><s><i><b>]</b>|</i></s></blockquote>
       </td>
     </tr>
   </tbody>
