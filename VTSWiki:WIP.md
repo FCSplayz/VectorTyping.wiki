@@ -1,3 +1,14 @@
+<table>
+  <tbody>
+    <tr>
+      <td>
+        <blockquote><i>|<b>[</b></i><code><kbd><i>This page documents an element of the VTS Wiki itself.</i></kbd></code><i><b>]</b>|</i></blockquote>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<br/>
+
 When a page has the following message box below:
 <table>
   <tbody>
