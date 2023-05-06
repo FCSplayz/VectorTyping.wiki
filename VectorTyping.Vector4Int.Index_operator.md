@@ -8,7 +8,8 @@
 Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> components using [0], [1], [2] or [3] respectively.<br/>
 <br/>
 
-<blockquote><pre>
+<blockquote><code><kbd>  csharp  </kbd></code>
+<table><tbody><tr><td><pre>
 <code><kbd> <i>1</i></kbd> using UnityEngine;                                                    </code>
 <code><kbd> <i>2</i></kbd>                                                                       </code>
 <code><kbd> <i>3</i></kbd> public class Example : <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html"><u>MonoBehaviour</u></a>                                  </code>
@@ -19,6 +20,6 @@ Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> comp
 <code><kbd> <i>8</i></kbd>         vec[3] = 5; // The same as vec.w = 5                          </code>
 <code><kbd> <i>9</i></kbd>     }                                                                 </code>
 <code><kbd><i>10</i></kbd> }                                                                     </code>
-</pre></blockquote>
+</pre></td></tr></tbody></table></blockquote>
 
 ##
