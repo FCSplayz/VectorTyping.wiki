@@ -89,7 +89,7 @@ This structure can be used to do 4D vector calculations and manipulations that d
       <td>W component of the vector.</td>
     </tr>
     <tr>
-      <td><a href="#"><u><samp>this[int]</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.this[int]"><u><samp>this[int]</samp></u></a></td>
       <td>Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> components using [0], [1], [2] or [3] respectively.</td>
     </tr>
   </tbody>
