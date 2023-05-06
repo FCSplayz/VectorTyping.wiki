@@ -5,7 +5,7 @@
 <samp>public int</samp>&ensp;<var><b>this[int]</b></var><samp>;</samp>
 
 ## Description
-Access the x, y, z or w components using [0], [1], [2] or [3] respectively.<br/>
+Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> components using [0], [1], [2] or [3] respectively.<br/>
 <br/>
 
 <blockquote>
