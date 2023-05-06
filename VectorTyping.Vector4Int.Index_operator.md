@@ -8,7 +8,7 @@
 Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> components using [0], [1], [2] or [3] respectively.<br/>
 <br/>
 
-<blockquote><code><kbd>  csharp  </kbd></code>
+<blockquote><b>{</b><code><kbd>  csharp  </kbd></code><b>}</b>
 <table><tbody><tr><td><pre>
 <code><kbd> <i>1</i></kbd> using UnityEngine;                                                    </code>
 <code><kbd> <i>2</i></kbd>                                                                       </code>
