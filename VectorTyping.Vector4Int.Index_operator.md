@@ -8,17 +8,17 @@
 Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> components using [0], [1], [2] or [3] respectively.<br/>
 <br/>
 
-<blockquote>
-  <code><kbd> <i>1</i></kbd> using UnityEngine;                                                    </code><br/>
-  <code><kbd> <i>2</i></kbd>                                                                       </code><br/>
-  <code><kbd> <i>3</i></kbd> public class Example : <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html"><u>MonoBehaviour</u></a>                                  </code><br/>
-  <code><kbd> <i>4</i></kbd> {                                                                     </code><br/>
-  <code><kbd> <i>5</i></kbd>     private void Start()                                              </code><br/>
-  <code><kbd> <i>6</i></kbd>     {                                                                 </code><br/>
-  <code><kbd> <i>7</i></kbd>         <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a> vec = new <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a>();  </code><br/>
-  <code><kbd> <i>8</i></kbd>         vec[3] = 5; // The same as vec.w = 5                          </code><br/>
-  <code><kbd> <i>9</i></kbd>     }                                                                 </code><br/>
-  <code><kbd><i>10</i></kbd> }                                                                     </code>
-</blockquote>
+<blockquote><pre>
+<code><kbd> <i>1</i></kbd> using UnityEngine;                                                    </code>
+<code><kbd> <i>2</i></kbd>                                                                       </code>
+<code><kbd> <i>3</i></kbd> public class Example : <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html"><u>MonoBehaviour</u></a>                                  </code>
+<code><kbd> <i>4</i></kbd> {                                                                     </code>
+<code><kbd> <i>5</i></kbd>     private void Start()                                              </code>
+<code><kbd> <i>6</i></kbd>     {                                                                 </code>
+<code><kbd> <i>7</i></kbd>         <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a> vec = new <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a>();  </code>
+<code><kbd> <i>8</i></kbd>         vec[3] = 5; // The same as vec.w = 5                          </code>
+<code><kbd> <i>9</i></kbd>     }                                                                 </code>
+<code><kbd><i>10</i></kbd> }                                                                     </code>
+</pre></blockquote>
 
 ##
