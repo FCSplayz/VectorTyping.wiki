@@ -73,19 +73,19 @@ This structure can be used to do 4D vector calculations and manipulations that d
 <table>
   <tbody>
     <tr>
-      <td><a href="#"><u><samp>x</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.x"><u><samp>x</samp></u></a></td>
       <td>X component of the vector.</td>
     </tr>
     <tr>
-      <td><a href="#"><u><samp>y</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.y"><u><samp>y</samp></u></a></td>
       <td>Y component of the vector.</td>
     </tr>
     <tr>
-      <td><a href="#"><u><samp>z</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.z"><u><samp>z</samp></u></a></td>
       <td>Z component of the vector.</td>
     </tr>
     <tr>
-      <td><a href="#"><u><samp>w</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.w"><u><samp>w</samp></u></a></td>
       <td>W component of the vector.</td>
     </tr>
     <tr>
