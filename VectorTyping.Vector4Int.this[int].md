@@ -1,0 +1,24 @@
+<blockquote>
+  <samp>int</samp> in <kbd><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping">VectorTyping</a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int">Vector4Int</a></kbd></blockquote>
+<p> </p>
+
+<samp>public int</samp>&ensp;<var><b>this[int]</b></var><samp>;</samp>
+
+## Description
+Access the x, y, z or w components using [0], [1], [2] or [3] respectively.<br/>
+<br/>
+
+<blockquote>
+  <code><kbd> <i>1</i></kbd> using UnityEngine;                                                    </code><br/>
+  <code><kbd> <i>2</i></kbd>                                                                       </code><br/>
+  <code><kbd> <i>3</i></kbd> public class Example : <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html"><u>MonoBehaviour</u></a>                                  </code><br/>
+  <code><kbd> <i>4</i></kbd> {                                                                     </code><br/>
+  <code><kbd> <i>5</i></kbd>     private void Start()                                              </code><br/>
+  <code><kbd> <i>6</i></kbd>     {                                                                 </code><br/>
+  <code><kbd> <i>7</i></kbd>         <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a> vec = new <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a>();  </code><br/>
+  <code><kbd> <i>8</i></kbd>         vec[3] = 5; // The same as vec.w = 5                          </code><br/>
+  <code><kbd> <i>9</i></kbd>     }                                                                 </code><br/>
+  <code><kbd><i>10</i></kbd> }                                                                     </code>
+</blockquote>
+
+##
