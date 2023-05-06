@@ -3,9 +3,9 @@
     <tr>
       <td align="center">
         <blockquote>
-          <s><i>!<b>[</b></i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&ensp;;</s><br/>
+          &ensp;&#8202;<s><i>!<b>[</b></i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&ensp;;</s><br/>
           <code><kbd>&nbsp;<i>This&nbsp;page documents&nbsp;an&nbsp;element of&nbsp;the&nbsp;VTS&nbsp;Wiki&nbsp;itself.</i>&nbsp;</kbd></code><br/>
-          <s>⸵&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<i><b>]</b>i</i></s>
+          &ensp;&#8202;<s>⸵&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<i><b>]</b>i</i></s>
         </blockquote>
       </td>
     </tr>
