@@ -14,7 +14,7 @@ Access the <samp>x</samp>, <samp>y</samp>, <samp>z</samp> or <samp>w</samp> comp
 <code><kbd> <i>2</i></kbd>                                                                       </code>
 <code><kbd> <i>3</i></kbd> public class Example : <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html"><u>MonoBehaviour</u></a>                                  </code>
 <code><kbd> <i>4</i></kbd> {                                                                     </code>
-<code><kbd> <i>5</i></kbd>     private void Start()                                              </code>
+<code><kbd> <i>5</i></kbd>     private void <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.Start.html"><u>Start</u></a>()                                              </code>
 <code><kbd> <i>6</i></kbd>     {                                                                 </code>
 <code><kbd> <i>7</i></kbd>         <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a> vec = new <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping"><u>VectorTyping</u></a>.<a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int"><u>Vector4Int</u></a>();  </code>
 <code><kbd> <i>8</i></kbd>         vec[3] = 5; // The same as vec.w = 5                          </code>
