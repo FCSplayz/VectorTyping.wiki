@@ -95,4 +95,15 @@ This structure can be used to do 4D vector calculations and manipulations that d
   </tbody>
 </table>
 
+
+## Constructors
+<table>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.Constructors"><u><samp>Vector4Int</samp></u></a></td>
+      <td>Constructs a new <samp>Vector4Int</samp>.</td>
+    </tr>
+  </tbody>
+</table>
+
 ##
