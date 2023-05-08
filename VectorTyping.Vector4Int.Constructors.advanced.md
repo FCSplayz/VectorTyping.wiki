@@ -1,4 +1,4 @@
-<blockquote><b>&nbsp;Disclaimer:</b><br/><kbd>The constructors documented in this page are more advanced<br/>and using basic constructors in their place can still achieve the same result.<br/><br/>These constructors only exist as a way to create Vector4Ints using other vectors<br/>and any additional axis information which would otherwise be missing.</kbd></blockquote>
+<blockquote><b>&nbsp;Disclaimer:</b><br/><kbd>The constructors documented in this page are more advanced and<br/>using basic constructors in their place can still achieve the same result.<br/><br/>These constructors only exist as a way to create Vector4Ints using other<br/>vectors and any additional axis information which would otherwise be missing.</kbd></blockquote>
 
 For more basic constructors, see the <a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.Constructors"><i>Vector4Int Constructors</i></a> page.
 
