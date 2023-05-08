@@ -26,43 +26,43 @@ This structure can be used to do 4D vector calculations and manipulations that d
 <table>
   <tbody>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>zero</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.zero"><u><samp>zero</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>one</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.one"><u><samp>one</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(1,&nbsp;1,&nbsp;1,&nbsp;1)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>up</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.up"><u><samp>up</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;1,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>down</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.down"><u><samp>down</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;-1,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>left</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.left"><u><samp>left</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(-1,&nbsp;0,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>right</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.right"><u><samp>right</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(1,&nbsp;0,&nbsp;0,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>forward</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.forward"><u><samp>forward</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;1,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>back</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.back"><u><samp>back</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;-1,&nbsp;0)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>outward</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.outward"><u><samp>outward</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;0,&nbsp;-1)</samp>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:Error404"><u><samp>inward</samp></u></a></td>
+      <td><a href="https://github.com/FCSplayz/VectorTyping/wiki/VectorTyping.Vector4Int.inward"><u><samp>inward</samp></u></a></td>
       <td>Shorthand for writing <samp>Vector4Int(0,&nbsp;0,&nbsp;0,&nbsp;1)</samp>.</td>
     </tr>
   </tbody>
