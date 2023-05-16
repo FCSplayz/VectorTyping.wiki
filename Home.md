@@ -5,6 +5,8 @@
 <br/>The main goal of this library is to create a more flexible set of Vector types, allowing for further functionality than those in the `UnityEngine` namespace.
 
 This scripting wiki will contain all the classes and namespaces in the VectorTyping library that are available to be used in scripts along with their methods, properties and any other information relevant to their use.
+
+If there is an issue with the Wiki, such as in a page that is not marked as a <a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:WIP">WIP</a> page for example, please feel free to submit an issue regarding it.
 <hr>
 
 ## Wiki Navigation
