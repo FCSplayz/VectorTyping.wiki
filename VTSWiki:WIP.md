@@ -19,7 +19,7 @@ When a page has the following message box below:
     <tr>
       <td align="center">
         <hr>
-        &nbsp;<code><kbd>🚧</kbd></code>&ensp;<b><i><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:WIP">-&thinsp;<u>This article is a work in&nbsp;progress.</u>&thinsp;-</a></b></i>&nbsp;
+        &nbsp;<code><kbd>🚧</kbd></code>&ensp;<b><i><a href="https://github.com/FCSplayz/VectorTyping/wiki/VTSWiki:WIP"><sup>_</sup>&thinsp;<u>This article is a work in&nbsp;progress.</u>&thinsp;<sup>_</sup></a></b></i>&nbsp;
         <hr>
         <p> </p>
       </td>
